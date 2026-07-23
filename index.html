@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramez Samy | Portfolio</title>
+    <meta name="description" content="Ramez Samy - Professional Web Developer & Mobile App Developer">
+    <meta name="keywords" content="Ramez Samy, Web Developer, Front-End, Back-End, Full Stack, Mobile Developer, Laravel, React">
+    <meta name="author" content="Ramez Samy">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== Welcome Screen ===== -->
+    <div class="welcome-screen" id="welcomeScreen">
+        <div class="code-rain" id="codeRain"></div>
+        <div class="welcome-content">
+            <div class="welcome-logo">
+                <i class="fas fa-code"></i>
+            </div>
+            <h1 class="welcome-title">WELCOME TO MY PORTFOLIO</h1>
+            <p class="welcome-subtitle">Get ready for an epic experience!</p>
+            <div class="welcome-loader">
+                <div class="loader-bar"></div>
+            </div>
+            <p style="color: var(--text-secondary); font-size: 14px;">Loading...</p>
+        </div>
+    </div>
+
+    <!-- ===== Loading Screen ===== -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p style="color: var(--primary-color); font-size: 18px; letter-spacing: 2px;">RS<span style="color: var(--secondary-color);">Ramez Programming</span></p>
+        </div>
+    </div>
+
+    <!-- ===== Navbar ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <div class="rs-logo-navbar">
+                    <div class="rs-ring rs-ring-1"></div>
+                    <div class="rs-ring rs-ring-2"></div>
+                    <div class="rs-ring rs-ring-3"></div>
+                    <div class="rs-dot rs-dot-1"></div>
+                    <div class="rs-dot rs-dot-2"></div>
+                    <div class="rs-dot rs-dot-3"></div>
+                    <div class="rs-hex">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <polygon points="50,5 90,27.5 90,72.5 50,95 10,72.5 10,27.5" fill="none" stroke="#00ff88" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <span class="rs-text">RS</span>
+                </div>
+                <span>Ramez Programming</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== Home Section ===== -->
+    <section class="home" id="home">
+        <div class="particles-container" id="particles-js"></div>
+        <div class="floating-code">
+            <span class="code-html">&lt;html&gt;</span>
+            <span class="code-css">{css}</span>
+            <span class="code-js">function()</span>
+            <span class="code-react">&lt;React/&gt;</span>
+            <span class="code-node">Node.js</span>
+        </div>
+        <div class="container">
+            <div class="home-content">
+                <div class="home-text">
+                    <p class="greeting">Hey, I'm</p>
+                    <h1 class="name">Ramez Samy</h1>
+                    <h2 class="typing-text">I'm a <span class="typed" id="typed"></span><span class="cursor-blink">|</span></h2>
+                    <p class="description">
+                        I am an IT person with several years of experience in frontend development, UI/UX, database, data analysis.
+                        Experienced in achievement or responsibility. Have technical skills such as PHP programming language, HTML, CSS, JavaScript.
+                    </p>
+                    <div class="social-icons">
+                        <a href="https://www.tiktok.com/@ramez_programming?_r=1&_t=ZS-97Q567kjCcP" class="social-icon" target="_blank">
+                            <i class="fab fa-tiktok"></i>
+                            <span class="tooltip">TikTok</span>
+                        </a>
+                        <a href="https://t.me/Ramezsamy2011" class="social-icon" target="_blank">
+                            <i class="fab fa-telegram"></i>
+                            <span class="tooltip">Telegram</span>
+                        </a>
+                        <a href="https://github.com/ramez485" class="social-icon" target="_blank">
+                            <i class="fab fa-github"></i>
+                            <span class="tooltip">GitHub</span>
+                        </a>
+                        <a href="https://wa.me/201205648577" class="social-icon" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <span class="tooltip">WhatsApp</span>
+                        </a>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-envelope"></i> Contact Me
+                        </a>
+                    </div>
+                </div>
+                <div class="home-image">
+                    <div class="image-container">
+                        <div class="orbit-ring ring-1"></div>
+                        <div class="orbit-ring ring-2"></div>
+                        <div class="orbit-ring ring-3"></div>
+                        <div class="profile-image">
+                            <img src="profile.jpg" alt="Ramez Samy">
+                        </div>
+                        <div class="neon-glow"></div>
+                        <div class="floating-icons">
+                            <div class="float-icon icon-1"><i class="fab fa-html5"></i></div>
+                            <div class="float-icon icon-2"><i class="fab fa-css3-alt"></i></div>
+                            <div class="float-icon icon-3"><i class="fab fa-js"></i></div>
+                            <div class="float-icon icon-4"><i class="fab fa-react"></i></div>
+                            <div class="float-icon icon-5"><i class="fab fa-node-js"></i></div>
+                            <div class="float-icon icon-6"><i class="fab fa-laravel"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== About Section ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <p class="section-subtitle">I'm a Web Developer</p>
+            <div class="about-content">
+                <div class="about-img">
+                    <div class="about-img-container">
+                        <img src="profile.jpg" alt="About Ramez">
+                        <div class="about-glow"></div>
+                    </div>
+                    <div class="about-border"></div>
+                </div>
+                <div class="about-text">
+                    <h3>Passionate Developer & Problem Solver</h3>
+                    <p>
+                        I have 2 years of learning and practical experience in web development. I work on both front-end and 
+                        back-end projects, creating modern and responsive websites. I enjoy solving complex problems and 
+                        transforming ideas into functional digital solutions.
+                    </p>
+                    <p>
+                        I continuously improve my skills and stay updated with the latest technologies. I have completed multiple 
+                        projects for various clients, focusing on quality and user experience. My passion for coding drives me 
+                        to build my future career in software development.
+                    </p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
+                            <div class="stat-number" data-target="2">0</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                            <div class="stat-number" data-target="10">0</div>
+                            <div class="stat-label">Completed Projects</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon"><i class="fas fa-smile"></i></div>
+                            <div class="stat-number" data-target="15">0</div>
+                            <div class="stat-label">Happy Clients</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon"><i class="fas fa-heart"></i></div>
+                            <div class="stat-number" data-target="100">0</div>
+                            <div class="stat-label">Passion For Coding</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Skills Section (✅ محدّث - مهارات كتير + Laravel + نسب معقولة) ===== -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">My <span>Skills</span></h2>
+            <p class="section-subtitle">Technologies I Work With</p>
+            <div class="skills-content">
+                
+                <!-- ===== Front-End ===== -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-laptop-code"></i> Front-End</h3>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fab fa-html5"></i> HTML5</span><span>95%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="95"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fab fa-css3-alt"></i> CSS3 / SASS</span><span>90%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="90"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fab fa-js"></i> JavaScript (ES6+)</span><span>85%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="85"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fab fa-react"></i> React.js</span><span>80%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="80"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fas fa-code"></i> TypeScript</span><span>75%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="75"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fas fa-wind"></i> Tailwind CSS</span><span>88%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="88"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fab fa-bootstrap"></i> Bootstrap 5</span><span>92%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="92"><div class="skill-glow"></div></div></div>
+                    </div>
+                </div>
+
+                <!-- ===== Back-End ===== -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Back-End</h3>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fab fa-php"></i> PHP</span><span>85%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="85"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fab fa-laravel"></i> Laravel</span><span>85%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="85"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fab fa-node-js"></i> Node.js</span><span>80%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="80"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fas fa-bolt"></i> Express.js</span><span>78%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="78"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fab fa-python"></i> Python</span><span>70%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="70"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fas fa-fire"></i> Firebase</span><span>82%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="82"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fas fa-project-diagram"></i> REST APIs</span><span>88%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="88"><div class="skill-glow"></div></div></div>
+                    </div>
+                </div>
+
+                <!-- ===== Databases ===== -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Databases</h3>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fas fa-database"></i> MySQL</span><span>85%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="85"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fas fa-leaf"></i> MongoDB</span><span>75%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="75"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fas fa-fire"></i> Firestore</span><span>80%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="80"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fas fa-database"></i> PostgreSQL</span><span>68%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="68"><div class="skill-glow"></div></div></div>
+                    </div>
+                </div>
+
+                <!-- ===== Tools & Others ===== -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Tools & Others</h3>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fab fa-git-alt"></i> Git & GitHub</span><span>88%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="88"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fab fa-figma"></i> Figma / UI Design</span><span>78%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="78"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fas fa-terminal"></i> VS Code</span><span>95%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="95"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fas fa-shield-alt"></i> Web Security</span><span>75%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="75"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fas fa-chart-line"></i> Data Analysis</span><span>70%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="70"><div class="skill-glow"></div></div></div>
+                    </div>
+                    
+                    <div class="skill-bar">
+                        <div class="skill-info"><span><i class="fas fa-mobile-alt"></i> Responsive Design</span><span>92%</span></div>
+                        <div class="skill-progress"><div class="skill-fill" data-width="92"><div class="skill-glow"></div></div></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Services Section ===== -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">My <span>Services</span></h2>
+            <p class="section-subtitle">What I Can Do For You</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                        <div class="service-glow"></div>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Custom website development using modern technologies and best practices. Responsive design, optimized performance, and clean code.</p>
+                    <div class="service-price">Price is discussed privately</div>
+                    <div class="service-features">
+                        <span><i class="fas fa-check"></i> Responsive Design</span>
+                        <span><i class="fas fa-check"></i> SEO Optimized</span>
+                        <span><i class="fas fa-check"></i> Fast Loading</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                        <div class="service-glow"></div>
+                    </div>
+                    <h3>Front-End Development</h3>
+                    <p>Creating beautiful and interactive user interfaces with modern frameworks. Focus on user experience and smooth animations.</p>
+                    <div class="service-price">Price is discussed privately</div>
+                    <div class="service-features">
+                        <span><i class="fas fa-check"></i> Modern UI/UX</span>
+                        <span><i class="fas fa-check"></i> Animations</span>
+                        <span><i class="fas fa-check"></i> Cross-Browser</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-server"></i>
+                        <div class="service-glow"></div>
+                    </div>
+                    <h3>Back-End Development</h3>
+                    <p>Building robust server-side applications and APIs with Laravel & Node.js. Database design, authentication, and secure data management.</p>
+                    <div class="service-price">Price is discussed privately</div>
+                    <div class="service-features">
+                        <span><i class="fas fa-check"></i> Secure APIs</span>
+                        <span><i class="fas fa-check"></i> Database Design</span>
+                        <span><i class="fas fa-check"></i> Authentication</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-wrench"></i>
+                        <div class="service-glow"></div>
+                    </div>
+                    <h3>Website Maintenance</h3>
+                    <p>Ongoing support and maintenance for your website. Updates, bug fixes, performance optimization, and security patches.</p>
+                    <div class="service-price">Price is discussed privately</div>
+                    <div class="service-features">
+                        <span><i class="fas fa-check"></i> Regular Updates</span>
+                        <span><i class="fas fa-check"></i> Bug Fixes</span>
+                        <span><i class="fas fa-check"></i> Security</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Projects Section ===== -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">My <span>Projects</span></h2>
+            <p class="section-subtitle">Recent Work I've Done</p>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="restrunt.jpg" alt="Royal Taste Restaurant">
+                        <div class="project-overlay">
+                            <a href="https://ramez485.github.io/restrunt/" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Visit Website
+                            </a>
+                        </div>
+                        <span class="project-number">01</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Royal Taste Restaurant</h3>
+                        <p>موقع احترافي لمطعم Royal Taste يتيح للعملاء استعراض قائمة الطعام، والتعرف على أشهر الوجبات والعروض الخاصة، وحجز الطاولات بسهولة.</p>
+                        <div class="project-tags">
+                            <span>html</span><span>css</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="ramez.jpg" alt="RS Solutions">
+                        <div class="project-overlay">
+                            <a href="https://ramez485.github.io/RS_solutions/" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Visit Website
+                            </a>
+                        </div>
+                        <span class="project-number">02</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>RS Solutions</h3>
+                        <p>RS Solutions هو موقع احترافي لشركة متخصصة في تطوير البرمجيات والحلول الرقمية الحديثة مع تصميم عصري يوفر تجربة مستخدم مميزة.</p>
+                        <div class="project-tags">
+                            <span>React</span><span>TypeScript</span><span>Tailwind Css</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="ramez2.jpg" alt="Tech Store">
+                        <div class="project-overlay">
+                            <a href="https://ramez485.github.io/teach_store/" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Visit Website
+                            </a>
+                        </div>
+                        <span class="project-number">03</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Tech Store</h3>
+                        <p>Tech Store هو متجر إلكتروني حديث ومتطور لعرض وبيع المنتجات التقنية والإلكترونية مع تصميم متجاوب يعمل بكفاءة على جميع الأجهزة.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="ramez4.jpg" alt="Prime Estates">
+                        <div class="project-overlay">
+                            <a href="https://ramez485.github.io/Prime_Estates/" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Visit Website
+                            </a>
+                        </div>
+                        <span class="project-number">04</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Prime Estates</h3>
+                        <p>Prime Estates هو موقع عقاري احترافي مصمم لعرض العقارات الفاخرة والاستثمارات العقارية بطريقة عصرية ومتطورة.</p>
+                        <div class="project-tags">
+                            <span>html</span><span>Css</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="ramez5.jpg" alt="RS Admin Dashboard">
+                        <div class="project-overlay">
+                            <a href="https://ramez485.github.io/RS_Admin_Dashboard/" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Visit Website
+                            </a>
+                        </div>
+                        <span class="project-number">05</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>RS Admin Dashboard</h3>
+                        <p>RS Admin Dashboard هي لوحة تحكم احترافية تتضمن إحصائيات تفاعلية، رسوم بيانية، إدارة المهام، ومركز الإشعارات.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="ramez6.jpg" alt="RedLine Motors">
+                        <div class="project-overlay">
+                            <a href="https://ramez485.github.io/RedLine_Motors/" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Visit Website
+                            </a>
+                        </div>
+                        <span class="project-number">06</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>RedLine Motors</h3>
+                        <p>RedLine Motors هو موقع احترافي لعرض السيارات الفاخرة والرياضية مع فلاتر بحث تفاعلية وإحصائيات متحركة.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 7 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="ramez7.jpg" alt="GreenLeaf Travel">
+                        <div class="project-overlay">
+                            <a href="https://ramez485.github.io/GreenLeaf_Travel/" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Visit Website
+                            </a>
+                        </div>
+                        <span class="project-number">07</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>GreenLeaf Travel</h3>
+                        <p>منصة سياحية احترافية تعرض الوجهات السياحية والباقات المختلفة مع تصميم عصري وتفاعلي.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 8 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="ramez8.jpg" alt="CyberBank Pro">
+                        <div class="project-overlay">
+                            <a href="https://ramez485.github.io/CyberBank_Pro/" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Visit Website
+                            </a>
+                        </div>
+                        <span class="project-number">08</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>CyberBank Pro</h3>
+                        <p>منصة مصرفية رقمية متطورة بتصميم عصري تركز على تجربة المستخدم والأمان وإدارة الخدمات المالية.</p>
+                        <div class="project-tags">
+                            <span>Socket.io</span><span>React</span><span>Node.js</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 9 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="ramez9.jpg" alt="NeuraAI">
+                        <div class="project-overlay">
+                            <a href="https://ramez485.github.io/NeuraAI/" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Visit Website
+                            </a>
+                        </div>
+                        <span class="project-number">09</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>NeuraAI</h3>
+                        <p>منصة ذكاء اصطناعي حديثة بنظام SaaS تضم واجهة مستقبلية مع تأثيرات بصرية متقدمة وخلفية شبكية متحركة.</p>
+                        <div class="project-tags">
+                            <span>React Native</span><span>Firebase</span><span>Charts</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 10 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="ramez10.jpg" alt="QuantumX">
+                        <div class="project-overlay">
+                            <a href="https://ramez485.github.io/QuantumX/" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Visit Website
+                            </a>
+                        </div>
+                        <span class="project-number">10</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>QuantumX</h3>
+                        <p>منصة تكنولوجية مستقبلية تجمع بين الذكاء الاصطناعي والحوسبة الكمية داخل واجهة تفاعلية متقدمة.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Contact Section ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact <span>Me</span></h2>
+            <p class="section-subtitle">Get In Touch</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="contact-glow"></div>
+                        </div>
+                        <h3>Address</h3>
+                        <p>Egypt, Cairo</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                            <div class="contact-glow"></div>
+                        </div>
+                        <h3>Phone</h3>
+                        <p>+20 1205648577</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                            <div class="contact-glow"></div>
+                        </div>
+                        <h3>Email</h3>
+                        <p>ramezsamy128@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-logo">
+                    <div class="logo-container">
+                        <div class="logo-glow"></div>
+                        <div class="logo-ring"></div>
+                        <div class="logo-ring logo-ring-2"></div>
+                        <div class="logo-hex">
+                            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <polygon points="50,5 90,27.5 90,72.5 50,95 10,72.5 10,27.5" fill="none" stroke="#00ff88" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text">RS</span>
+                        <span class="logo-brand">Ramez Samy</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-code"></i>
+                    <span>Ramez Programming</span>
+                </div>
+                <p>© 2026 Ramez Samy. All Rights Reserved.</p>
+                <div class="footer-social">
+                    <a href="https://www.tiktok.com/@ramez_programming" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://t.me/Ramezsamy2011" target="_blank"><i class="fab fa-telegram"></i></a>
+                    <a href="https://github.com/ramez485" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://wa.me/201205648577" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== Back to Top ===== -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
